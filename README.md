@@ -1,5 +1,10 @@
 # Welcome to Online Exam System Project
 
+> [!IMPORTANT]
+> **A new version is available: [online-exam-system-v2](https://github.com/ashrafeldawody/online-exam-system-v2)**
+>
+> The system has been rebuilt from scratch with NestJS, Prisma, PostgreSQL and React in a Turborepo monorepo. It keeps every feature of this version and adds timed exams with autosave, random questions by topic, automatic grading with an essay review queue, reports, Excel import and export, and a full test suite. This PHP version is no longer developed.
+
 This project is a part of the Digital transformation of 6th Of October University
 
 ## Demo
